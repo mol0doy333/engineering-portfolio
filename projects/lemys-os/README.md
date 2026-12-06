@@ -27,7 +27,9 @@ Screenshots from a local LEMYS Studio demo with synthetic data.
 
 ### Overview
 
-![LEMYS Studio home cards showing GPU load, the active event, and operator shortcuts](../../media/lemys-home.png)
+![Full LEMYS Studio home page with navigation, system status, GPU monitoring, and the active demo event](../../media/lemys-home.png)
+
+*Full dashboard in a local demo with anonymized tenant branding.*
 
 ### Knowledge base
 
