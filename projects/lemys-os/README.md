@@ -27,7 +27,7 @@ Screenshots from a local LEMYS Studio demo with synthetic data.
 
 ### Overview
 
-![Full LEMYS Studio home page with navigation, system status, GPU monitoring, and the active demo event](../../media/lemys-home.png)
+![Full LEMYS Studio home page with navigation, system status, GPU monitoring, and the active demo event](../../media/lemys-home-full.png)
 
 *Full dashboard in a local demo with anonymized tenant branding.*
 
