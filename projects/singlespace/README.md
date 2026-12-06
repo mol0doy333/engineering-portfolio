@@ -6,6 +6,12 @@ SingleSpace combines messaging, meetings, tasks, calendars, shared files, and br
 
 The application has **12 primary user-facing modules**. A December 2026 inventory counted **293,281 lines across 1,451 code files**, including tests and blank lines. The count covers the main application and excludes dependencies, generated builds, and adjacent projects. It describes the size of that snapshot.
 
+## Interface preview
+
+![SingleSpace document editor with a synthetic workspace document](../../media/singlespace.png)
+
+*The SingleSpace document editor with a fictional project launch brief.*
+
 ## Product capabilities
 
 | Area | What I built |

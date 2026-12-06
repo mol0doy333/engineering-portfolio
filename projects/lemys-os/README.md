@@ -10,6 +10,12 @@ LEMYS OS runs a Russian-language voice assistant on a Unitree G1. It combines on
 
 In a before-and-after test with two ordinary dialogue prompts, time from text submission to the first meaningful audio improved from **9.79 to 6.64 s** and from **5.68 to 4.21 s**. The models ran on the robot's Jetson Orin NX. The test harness simulated playback and stopped the timer at the first PCM window that crossed an audio threshold.
 
+## Interface preview
+
+![LEMYS Studio testing workspace with dialogue controls and a gesture preview](../../media/lemys-studio.png)
+
+*The Studio testing workspace and its built-in gesture preview, captured in a local demo.*
+
 ## What the system does
 
 | Area | Implementation and validation |
