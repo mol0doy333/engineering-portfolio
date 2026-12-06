@@ -6,6 +6,10 @@ LEMYS OS runs a Russian-language voice assistant on a Unitree G1. It combines on
 
 [Portfolio](../../README.md) · [Benchmarks](../../benchmarks/README.md) · [Architecture](../../architecture/README.md)
 
+## Dialogue latency on Unitree G1
+
+In a before-and-after test with two ordinary dialogue prompts, time from text submission to the first meaningful audio improved from **9.79 to 6.64 s** and from **5.68 to 4.21 s**. The models ran on the robot's Jetson Orin NX. The test harness simulated playback and stopped the timer at the first PCM window that crossed an audio threshold.
+
 ## What the system does
 
 | Area | Implementation and validation |
@@ -82,7 +86,6 @@ sequenceDiagram
 | Jetson, on-device WebSocket benchmark | Substantive answer onset across 12 text and prerecorded-audio turns | 2.33–15.44 s |
 | Jetson, on-device WebSocket benchmark | Start of a separate acknowledgement in four of those turns | 1.15–2.30 s |
 | Jetson, retrieval check | Expected passages found across 12 selected prompts, each queried three times | 12/12 prompts |
-| Jetson, two-prompt comparison | Ordinary dialogue prompts, submitted text to first PCM window crossing the audio threshold | 9.79 → 6.64 s and 5.68 → 4.21 s |
 | Unitree G1, room recording | One typed knowledge question played through the robot speaker | Cue ≈ 1.43 s, substantive audio ≈ 7.96 s |
 | Unitree G1, deployment check | Published knowledge-base documents verified on the deployed system | 391 |
 | Unitree G1, field testing | Physical dialogue sessions documented | 2 |
@@ -96,4 +99,4 @@ Before   ████████████████  15.52–16.94 s
 After    ████████           7.73 s
 ```
 
-The PC comparison starts with ready text and estimates playback onset from PCM audio with a simulated sink. Speech recognition, turn-end detection, and physical playback are outside that interval. The on-device WebSocket test starts at text submission or the end of a prerecorded utterance and estimates answer onset from client audio. The two-prompt Jetson comparison used text input and simulated playback. The room recording gives a separate example of when a listener heard the cue and the answer.
+The PC comparison starts with ready text and estimates playback onset from PCM audio with a simulated sink. Speech recognition, turn-end detection, and physical playback are outside that interval. The on-device WebSocket test starts at text submission or the end of a prerecorded utterance and estimates answer onset from client audio. The room recording gives an example of when a listener heard the cue and the answer.

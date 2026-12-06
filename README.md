@@ -11,6 +11,7 @@ I build intelligent systems, enterprise software, and AI-powered products — fr
 
 | Project | Result | Test setting |
 | --- | --- | --- |
+| LEMYS OS | **9.79 → 6.64 s** and **5.68 → 4.21 s** to first meaningful audio | Two ordinary dialogue prompts on Unitree G1, typed input and simulated playback |
 | LEMYS OS | **15.5–16.9 s → 7.7 s** to estimated audio onset from PCM | One warmed PC scenario, timed from ready text |
 | LEMYS OS | **2 sessions** on Unitree G1 and **391 documents** verified at deployment | Physical robot sessions and a separate knowledge-base inventory check |
 | SingleSpace | **10 simultaneous editors per file** in each online editor | Separate document and spreadsheet tests |
