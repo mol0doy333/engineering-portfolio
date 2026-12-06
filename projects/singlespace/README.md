@@ -1,3 +1,5 @@
+<img src="../../media/singlespace-logo.png" alt="SingleSpace logo" width="80" height="80">
+
 # SingleSpace
 
 **Enterprise collaboration and productivity platform**
@@ -5,12 +7,6 @@
 SingleSpace combines messaging, meetings, tasks, calendars, shared files, and browser-based document and spreadsheet editing in one web application. I built across the interface, application services, real-time collaboration, and release workflows.
 
 The application has **12 primary user-facing modules**. A December 2026 inventory counted **293,281 lines across 1,451 code files**, including tests and blank lines. The count covers the main application and excludes dependencies, generated builds, and adjacent projects. It describes the size of that snapshot.
-
-## Interface preview
-
-![SingleSpace document editor with a synthetic workspace document](../../media/singlespace.png)
-
-*The SingleSpace document editor with a fictional project launch brief.*
 
 ## Product capabilities
 
@@ -20,6 +16,26 @@ The application has **12 primary user-facing modules**. A December 2026 inventor
 | Chat and meetings | Socket.IO messaging, audio and video over WebRTC, and LiveKit group calls. Whisper transcribes meeting recordings. The resulting transcripts feed AI-generated summaries of decisions and follow-up tasks. |
 | Document and spreadsheet editors | Browser-based editing, spreadsheet formulas, DOCX and XLSX import and export, and simultaneous editing with Yjs. Changes made offline synchronize after reconnection. |
 | Release operations | Docker Compose deployment with database migrations, readiness checks, and a rollback path. |
+
+## Interface preview
+
+Screenshots from the running application with synthetic workspace data.
+
+### Chats
+
+![SingleSpace chats with a demonstration team conversation](../../media/singlespace-chat.png)
+
+### File workspace
+
+![SingleSpace file workspace with demonstration folders and documents](../../media/singlespace-files.png)
+
+### Document editor
+
+![SingleSpace document editor with a fictional project launch brief](../../media/singlespace.png)
+
+### Spreadsheet editor
+
+![SingleSpace spreadsheet editor with a demonstration workbook](../../media/singlespace-sheets.png)
 
 ## Conceptual architecture
 

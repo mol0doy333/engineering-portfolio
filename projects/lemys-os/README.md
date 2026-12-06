@@ -10,12 +10,6 @@ LEMYS OS runs a Russian-language voice assistant on a Unitree G1. It combines on
 
 In a before-and-after test with two ordinary dialogue prompts, time from text submission to the first meaningful audio improved from **9.79 to 6.64 s** and from **5.68 to 4.21 s**. The models ran on the robot's Jetson Orin NX. The test harness simulated playback and stopped the timer at the first PCM window that crossed an audio threshold.
 
-## Interface preview
-
-![LEMYS Studio testing workspace with dialogue controls and a gesture preview](../../media/lemys-studio.png)
-
-*The Studio testing workspace and its built-in gesture preview, captured in a local demo.*
-
 ## What the system does
 
 | Area | Implementation and validation |
@@ -26,6 +20,26 @@ In a before-and-after test with two ordinary dialogue prompts, time from text su
 | Face matching and access | The local enrollment and recognition flow was exercised in Studio using test images and a temporary database. A current, unambiguous match can select an opted-in profile. The dialogue layer checks permission separately before using its history. Face matching is a personalization signal, with liveness and speaker attribution still to validate in the field. |
 | Robot integration | The software integrates the G1's embedded microphone, speaker, and camera. Two physical sessions exposed practical issues with short follow-up questions, speaker selection, and camera framing. |
 | Dialogue gestures | A browser prototype in Studio previews greeting and conversational gestures against recorded audio, including cancellation on interruption. This prototype was validated in the browser and awaits validation on the physical robot. |
+
+## Interface preview
+
+Screenshots from a local LEMYS Studio demo with synthetic data.
+
+### Overview
+
+![LEMYS Studio home cards showing GPU load, the active event, and operator shortcuts](../../media/lemys-home.png)
+
+### Knowledge base
+
+![LEMYS Studio knowledge base with published demonstration documents](../../media/lemys-knowledge.png)
+
+### Event context
+
+![LEMYS Studio event editor with a demonstration agenda and FAQ](../../media/lemys-events.png)
+
+### Testing
+
+![LEMYS Studio testing workspace with dialogue controls and a gesture preview](../../media/lemys-studio.png)
 
 ## System architecture
 

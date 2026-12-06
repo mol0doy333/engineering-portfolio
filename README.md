@@ -7,7 +7,7 @@ I build intelligent systems, enterprise software, and AI-powered products — fr
 - **[LEMYS OS](projects/lemys-os/README.md)** — Local AI System for Humanoid Robotics. A voice stack for Unitree G1 with local model inference, source-grounded answers, and an operator interface.
 - **[SingleSpace](projects/singlespace/README.md)** — Enterprise Collaboration & Productivity Platform. Real-time messaging and meetings, AI meeting recaps, and online editors with collaborative and offline editing.
 
-[Preview LEMYS Studio](projects/lemys-os/README.md#interface-preview) · [Preview SingleSpace](projects/singlespace/README.md#interface-preview)
+[LEMYS Studio gallery](projects/lemys-os/README.md#interface-preview) · [SingleSpace gallery](projects/singlespace/README.md#interface-preview)
 
 ## Measured results
 
